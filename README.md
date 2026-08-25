@@ -53,6 +53,12 @@ uvicorn app:main --reload
 
 Server starts on `http://localhost:8000`. Swagger UI at `/docs`. ReDoc at `/redoc`.
 
+## Live Demo
+
+Deployed on Render: https://spendwise-api-9b2o.onrender.com
+
+API docs: https://spendwise-api-9b2o.onrender.com/docs
+
 ## Testing
 
 Tests run against whatever `DATABASE_URL` is configured. Each test creates a random test user and cleans up only that user's data.
